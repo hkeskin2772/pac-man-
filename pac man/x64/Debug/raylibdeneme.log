@@ -1,0 +1,14 @@
+﻿  raylibdeneme.c
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(408,60): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(408,64): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(409,38): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(409,42): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(409,97): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(409,101): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(418,36): warning C4244: '=': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(419,36): warning C4244: '=': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(497,24): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(497,41): warning C4244: 'başlatılıyor': 'int' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(626,31): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\raylibdeneme\raylibdeneme.c(633,27): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  raylibdeneme.vcxproj -> C:\Users\Hp\source\repos\ilk proje\bismillah\raylibdeneme\x64\Debug\raylibdeneme.exe
